@@ -32,10 +32,6 @@ The assessment follows the standard ethical hacking methodology across four majo
 
 ---
 
-## Disclaimer: 
-
-This project was conducted solely for educational purposes as part of an academic course, and all activities were limited to passive reconnaissance and non-intrusive scanning techniques — no harmful tools, exploits, or unauthorized actions were used against the target at any point.
-
 ## 🎯 Target
 
 **Domain:** `okstate.edu` (Oklahoma State University)  
@@ -145,6 +141,12 @@ This project was conducted **strictly for academic purposes** as part of the GUt
 - No unauthorized access, exploitation, credential usage, or data modification was performed
 
 > This repository is intended for **educational reference only**. Do not replicate these techniques against any system without explicit written authorization.
+
+---
+
+## The Full Report
+
+You can find the full report of our work in the main directory, you will find a pdf file that includes everything we did in detail.
 
 ---
 
